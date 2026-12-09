@@ -1,0 +1,27 @@
+# ---------- Secrets ----------
+# Real passwords live in .env and must NEVER be committed.
+.env
+
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# ---------- Airflow ----------
+logs/
+airflow.db
+airflow-webserver.pid
+
+# ---------- Docker volumes / local data ----------
+# If you ever map volumes to local folders, keep them out of Git.
+volumes/
+data/
+*.csv
+
+# ---------- Editors / OS ----------
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
