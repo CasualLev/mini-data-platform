@@ -6,7 +6,7 @@ About 5% of the rows are deliberately "dirty" (duplicates, missing values,
 bad numbers, messy text) so the Airflow pipeline has something to clean.
 
 Usage:
-    python generate_sales.py --rows 200
+    python sales_generator.py --rows 200
 """
 import argparse
 import csv

@@ -6,11 +6,11 @@ WORKDIR /app
 COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 
-COPY generate_sales.py .
+COPY sales_generator.py .
 
 # Don't run as root inside the container
 RUN useradd --create-home appuser
 USER appuser
 
-ENTRYPOINT ["python", "generate_sales.py"]
+ENTRYPOINT ["python", "sales_generator.py"]
 CMD ["--rows", "200"]
