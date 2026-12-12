@@ -1,5 +1,5 @@
 """Unit tests for the data generator (no MinIO needed)."""
-from generate_sales import COLUMNS, generate_rows, rows_to_csv_bytes
+from sales_generator import COLUMNS, generate_rows, rows_to_csv_bytes
 
 
 def test_generates_requested_rows_plus_duplicates():

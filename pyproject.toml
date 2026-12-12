@@ -8,8 +8,7 @@ select = ["E", "F", "I", "B"]
 
 [tool.ruff.lint.isort]
 # Our own modules (so ruff groups them after third-party libraries)
-known-first-party = ["sales_cleaning", "generate_sales"]
-
+known-first-party = ["sales_cleaning", "sales_generator"]
 [tool.pytest.ini_options]
 # Let tests import modules from these folders
 pythonpath = ["dags", "data_generator"]
