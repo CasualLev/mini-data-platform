@@ -9,8 +9,8 @@ RUN pip install --no-cache-dir -r requirements.txt
 COPY sales_generator.py .
 
 # Don't run as root inside the container
-RUN useradd --create-home appuser
-USER appuser
+RUN useradd --create-home --no-log-init --uid 10001 appuser
+USER 10001
 
 ENTRYPOINT ["python", "sales_generator.py"]
 CMD ["--rows", "200"]

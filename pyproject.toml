@@ -1,0 +1,16 @@
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+# E/F = common errors, I = sorted imports, B = likely bugs
+select = ["E", "F", "I", "B"]
+
+[tool.ruff.lint.isort]
+# Our own modules (so ruff groups them after third-party libraries)
+known-first-party = ["sales_cleaning", "generate_sales"]
+
+[tool.pytest.ini_options]
+# Let tests import modules from these folders
+pythonpath = ["dags", "data_generator"]
+testpaths = ["tests"]

@@ -1,0 +1,5 @@
+# Tools used only for development and CI (not inside the containers)
+pandas>=2.0,<3
+minio>=7.2,<8
+pytest>=8,<9
+ruff>=0.8

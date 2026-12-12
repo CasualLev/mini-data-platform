@@ -13,12 +13,11 @@ import os
 from datetime import timedelta
 
 import pandas as pd
+from airflow.providers.postgres.hooks.postgres import PostgresHook
+from airflow.sdk import dag, task
 from minio import Minio
 from minio.commonconfig import CopySource
 from pendulum import datetime
-
-from airflow.providers.postgres.hooks.postgres import PostgresHook
-from airflow.sdk import dag, task
 
 from sales_cleaning import clean_sales_data
 
