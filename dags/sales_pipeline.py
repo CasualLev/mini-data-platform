@@ -124,7 +124,7 @@ def sales_pipeline():
 
     @task
     def load_to_postgres(files):
-        """Insert clean rows into Postgres, then archive the raw file
+        """Insert clean rows into Postgres, then archive the raw file."""
         client = get_minio_client()
         hook = PostgresHook(postgres_conn_id=POSTGRES_CONN_ID)
         hook.run(CREATE_TABLE_SQL)
